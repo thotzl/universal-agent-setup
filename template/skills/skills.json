@@ -111,6 +111,14 @@
       "description": "Master orchestrator: Dual-loop governance, spec-driven verification, and circuit breakers",
       "tags": ["core", "engineering", "standards"],
       "required": false
+    },
+    {
+      "id": "core-wiki-builder",
+      "file": "15-core-wiki-builder.md",
+      "version": "1.0.0",
+      "description": "Linked Markdown wiki: structure, article rules, compile/recompile/audit from local sources",
+      "tags": ["core", "documentation", "wiki"],
+      "required": false
     }
   ]
 }
