@@ -59,8 +59,8 @@
     {
       "id": "core-ops-and-ticketing",
       "file": "08-core-ops-and-ticketing.md",
-      "version": "1.0.0",
-      "description": "Optional local Markdown ticketing (.tickets/) for repos without an external tracker, atomic changelogs",
+      "version": "1.1.0",
+      "description": "Optional local Markdown ticketing (.tickets/) for repos without an external tracker: status folders, duplicate search, next-ID rule, verification on close, atomic changelogs",
       "tags": ["core", "operations", "gitops"],
       "required": false
     },
@@ -118,6 +118,22 @@
       "version": "1.0.0",
       "description": "Linked Markdown wiki: structure, article rules, compile/recompile/audit from local sources",
       "tags": ["core", "documentation", "wiki"],
+      "required": false
+    },
+    {
+      "id": "core-increment-workflow",
+      "file": "16-core-increment-workflow.md",
+      "version": "1.0.0",
+      "description": "Fixed per-increment sequence from plan to report: tests, docs, ADR, ticket, changelog, commit and version as one bundle",
+      "tags": ["core", "workflows", "process"],
+      "required": false
+    },
+    {
+      "id": "core-multi-agent-collaboration",
+      "file": "17-core-multi-agent-collaboration.md",
+      "version": "1.0.0",
+      "description": "Several agent sessions on one repo: orchestrator and topic roles, branch per session, merging, compact messages, bundled checks",
+      "tags": ["core", "workflows", "multi-agent"],
       "required": false
     }
   ]

@@ -111,3 +111,5 @@ Click any link below to jump directly to its documentation page:
 - [13. Project & AI Workflows Guide](./wiki/13-core-project-workflows.md)
 - [14. Agentic Engineering Standard Guide](./wiki/14-core-agentic-engineering.md)
 - [15. Wiki Builder Guide](./wiki/15-core-wiki-builder.md)
+- [16. Increment Workflow Guide](./wiki/16-core-increment-workflow.md)
+- [17. Multi-Agent Collaboration Guide](./wiki/17-core-multi-agent-collaboration.md)
